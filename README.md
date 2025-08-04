@@ -1,6 +1,6 @@
 # SuperStore Sales Forecasting Dashboard
 
-![Dashboard Preview](screenshots/dashboard_overview.png)
+![Dashboard Preview](screenshots/dashboard.png)
 
 ## 📊 Project Overview
 An interactive Power BI dashboard for analyzing and forecasting sales data for a retail superstore. This project demonstrates data visualization, time series forecasting, and business intelligence capabilities.
